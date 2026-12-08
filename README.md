@@ -25,3 +25,13 @@ Everything in a public repository, including PDFs and older commits, is publicly
 
 ## Design notes
 Chronicles and world entries use the supplied prose; Kan-ye is standardized to Kayne, with Kanye retained as an alias. Character profiles and discovery entries summarize the supplied sheets and Session 1. Hop has a provisional entry from the narrative only. No portraits were invented. The title is provisional. Hover over highlighted terms for a short description, or click to open an entry. On touch screens, tap to open the entry. Search covers titles, aliases, summaries and prose.
+
+## Version 3 update
+
+Navigation: Chronicles, Quests, Characters, World, Pantheons, Artifacts. Player characters appear first. New quest and pantheon files are indexed in entries.json. Three former artifact files are no longer indexed and may be deleted from the repository.
+
+## Version 4 — Session 2
+
+The Maps section includes the world map, regional panorama, and two player maps. Session 2 has opening and closing illustrations using the optional manifest fields `image_caption`, `image_class`, `end_image`, and `end_image_caption`. Ashur-dan and the Wandering Undead Abbot have character entries; The Mystery of the Scriptorium is an active quest.
+
+For an existing version 3 repository, extract the update ZIP and upload its contents to the repository root, retaining the folder structure. This replaces the manifest, JavaScript, stylesheet and README and adds new content and assets. No deletions are required. If you have made changes since version 3, merge rather than blindly replacing those four files.
